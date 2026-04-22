@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>B² x The Fifth Sense — Community Pitch</title>
+<title>B² x The Fifth Sense — Revised Proposal v2</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;900&family=Bricolage+Grotesque:wght@300;400;600;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
@@ -31,6 +31,7 @@
   .cover-grid{position:absolute;inset:0;display:grid;grid-template-columns:repeat(8,1fr);pointer-events:none;}
   .hg{border-right:1px solid var(--faint);}
   .cover-wm{position:absolute;bottom:-20px;right:-8px;font-family:'Unbounded',sans-serif;font-size:220px;font-weight:900;color:rgba(200,242,58,0.03);line-height:1;pointer-events:none;letter-spacing:-6px;}
+  .cover-stamp{position:absolute;top:32px;right:32px;font-family:'DM Mono',monospace;font-size:9px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--punch);border:1px solid var(--punch);padding:6px 10px;z-index:3;}
   .collab{position:relative;z-index:2;display:flex;align-items:center;gap:20px;margin-bottom:36px;}
   .brand-tag{font-family:'Unbounded',sans-serif;font-weight:900;font-size:13px;letter-spacing:0.06em;text-transform:uppercase;color:var(--cream);-webkit-font-smoothing:antialiased;}
   .brand-tag.acid{color:var(--acid);}
@@ -38,8 +39,8 @@
   .cover-label{font-family:'DM Mono',monospace;font-size:9px;font-weight:300;letter-spacing:0.25em;text-transform:uppercase;color:var(--dim);margin-bottom:16px;}
   .cover-hl{font-family:'Unbounded',sans-serif;font-weight:900;font-size:52px;line-height:0.88;letter-spacing:-2px;text-transform:uppercase;color:var(--cream);-webkit-font-smoothing:antialiased;}
   .cover-hl .ac{color:var(--acid);}
-  .cover-sub{font-family:'Bricolage Grotesque',sans-serif;font-weight:300;font-size:15px;color:var(--dim);line-height:1.68;margin-top:20px;max-width:480px;}
-  .cover-meta{display:flex;gap:24px;margin-top:32px;}
+  .cover-sub{font-family:'Bricolage Grotesque',sans-serif;font-weight:300;font-size:15px;color:var(--dim);line-height:1.68;margin-top:20px;max-width:520px;}
+  .cover-meta{display:flex;gap:24px;margin-top:32px;flex-wrap:wrap;}
   .meta-item{display:flex;flex-direction:column;gap:4px;}
   .meta-label{font-family:'DM Mono',monospace;font-size:8px;font-weight:300;letter-spacing:0.2em;text-transform:uppercase;color:rgba(245,240,232,0.3);}
   .meta-val{font-family:'DM Mono',monospace;font-size:10px;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--acid);}
@@ -62,106 +63,121 @@
   .insight-inner{background:#111;padding:28px 28px 24px;border-left:3px solid var(--acid);}
   .insight-q{font-family:'Unbounded',sans-serif;font-weight:900;font-size:26px;color:var(--cream);line-height:1.1;letter-spacing:-0.5px;-webkit-font-smoothing:antialiased;}
   .insight-q .ac{color:var(--acid);}
-  .insight-body{font-family:'Bricolage Grotesque',sans-serif;font-weight:300;font-size:14px;color:var(--dim);line-height:1.72;margin-top:14px;max-width:560px;}
+  .insight-q .pu{color:var(--punch);}
+  .insight-body{font-family:'Bricolage Grotesque',sans-serif;font-weight:300;font-size:14px;color:var(--dim);line-height:1.72;margin-top:14px;max-width:580px;}
+  .insight-body strong{color:var(--cream);font-weight:600;}
 
-  /* STAT ROW */
-  .stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin:0 32px 2px;}
-  .stat-card{background:#111;padding:22px 20px;display:flex;flex-direction:column;gap:8px;}
-  .stat-n{font-family:'Unbounded',sans-serif;font-weight:900;font-size:38px;color:var(--acid);line-height:1;letter-spacing:-1px;-webkit-font-smoothing:antialiased;}
-  .stat-lbl{font-family:'DM Mono',monospace;font-size:8px;font-weight:300;letter-spacing:0.16em;text-transform:uppercase;color:var(--dim);}
+  /* REQUIREMENTS RECAP */
+  .recap-row{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin:0 32px 2px;}
+  .recap-card{background:#111;padding:22px 20px;display:flex;flex-direction:column;gap:8px;}
+  .recap-n{font-family:'Unbounded',sans-serif;font-weight:900;font-size:44px;color:var(--acid);line-height:1;letter-spacing:-1px;-webkit-font-smoothing:antialiased;}
+  .recap-lbl{font-family:'DM Mono',monospace;font-size:8px;font-weight:300;letter-spacing:0.16em;text-transform:uppercase;color:var(--dim);line-height:1.5;}
+  .recap-sub{font-family:'Bricolage Grotesque',sans-serif;font-weight:400;font-size:11px;color:var(--cream);margin-top:2px;}
 
-  /* TWO COL */
+  /* CITY ROW */
+  .city-row{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin:0 32px 2px;}
+  .city-card{background:#111;padding:20px;display:flex;flex-direction:column;gap:6px;}
+  .city-tag{font-family:'DM Mono',monospace;font-size:8px;font-weight:300;letter-spacing:0.18em;text-transform:uppercase;color:var(--acid);}
+  .city-name{font-family:'Unbounded',sans-serif;font-weight:900;font-size:18px;color:var(--cream);letter-spacing:-0.5px;-webkit-font-smoothing:antialiased;}
+  .city-note{font-family:'Bricolage Grotesque',sans-serif;font-weight:300;font-size:11px;color:var(--dim);line-height:1.5;margin-top:4px;}
+
+  /* TIER BLOCK */
+  .tier-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:2px;padding:0 32px;}
+  .tier-card{background:#111;padding:22px 20px;display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden;}
+  .tier-card.mid{border-top:2px solid var(--acid);}
+  .tier-card.hero{border-top:2px solid var(--punch);}
+  .tier-card.light{border-top:2px solid rgba(245,240,232,0.3);}
+  .tier-num{font-family:'DM Mono',monospace;font-size:8px;font-weight:300;letter-spacing:0.2em;text-transform:uppercase;color:var(--dim);}
+  .tier-name{font-family:'Unbounded',sans-serif;font-weight:900;font-size:14px;color:var(--cream);letter-spacing:-0.3px;text-transform:uppercase;-webkit-font-smoothing:antialiased;}
+  .tier-price{font-family:'Unbounded',sans-serif;font-weight:900;font-size:22px;color:var(--acid);line-height:1;letter-spacing:-0.5px;-webkit-font-smoothing:antialiased;}
+  .tier-price.pu{color:var(--punch);}
+  .tier-price.wh{color:var(--cream);}
+  .tier-body{font-family:'Bricolage Grotesque',sans-serif;font-weight:300;font-size:11px;color:var(--dim);line-height:1.6;}
+  .tier-examples{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px;}
+  .tx{font-family:'DM Mono',monospace;font-size:7px;font-weight:300;letter-spacing:0.14em;text-transform:uppercase;padding:4px 8px;border:1px solid var(--faint);color:var(--dim);}
+
+  /* ALLOCATION BLOCK */
+  .alloc-block{padding:0 32px;}
+  .alloc-inner{background:var(--acid);padding:28px;position:relative;overflow:hidden;}
+  .alloc-wm{position:absolute;bottom:-12px;right:10px;font-family:'Unbounded',sans-serif;font-size:100px;font-weight:900;color:rgba(13,13,13,0.06);line-height:1;pointer-events:none;}
+  .alloc-label{font-family:'DM Mono',monospace;font-size:8px;font-weight:300;letter-spacing:0.2em;text-transform:uppercase;color:rgba(13,13,13,0.4);margin-bottom:8px;}
+  .alloc-hl{font-family:'Unbounded',sans-serif;font-weight:900;font-size:32px;color:var(--ink);line-height:0.9;letter-spacing:-1px;text-transform:uppercase;-webkit-font-smoothing:antialiased;}
+  .alloc-hl .pu{color:var(--punch);}
+  .alloc-body{font-family:'Bricolage Grotesque',sans-serif;font-weight:400;font-size:13px;color:rgba(13,13,13,0.65);line-height:1.6;margin-top:14px;max-width:540px;}
+  .alloc-rows{display:flex;flex-direction:column;gap:2px;margin-top:18px;}
+  .ar{background:var(--ink);padding:12px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;}
+  .ar-left{display:flex;flex-direction:column;gap:2px;}
+  .ar-name{font-family:'Bricolage Grotesque',sans-serif;font-weight:600;font-size:12px;color:var(--cream);}
+  .ar-note{font-family:'DM Mono',monospace;font-size:8px;font-weight:300;letter-spacing:0.14em;text-transform:uppercase;color:var(--dim);}
+  .ar-val{font-family:'Unbounded',sans-serif;font-weight:900;font-size:14px;color:var(--acid);letter-spacing:-0.3px;-webkit-font-smoothing:antialiased;}
+  .ar-total{background:var(--punch);padding:14px 18px;display:flex;justify-content:space-between;align-items:center;margin-top:6px;}
+  .ar-total .ar-name{color:var(--ink);font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:0.04em;}
+  .ar-total .ar-val{color:var(--ink);font-size:18px;}
+
+  /* CALENDAR */
+  .cal-block{padding:0 32px;}
+  .cal-row{display:grid;grid-template-columns:80px 1fr;gap:2px;margin-bottom:2px;}
+  .cal-month{background:#111;padding:18px 16px;display:flex;flex-direction:column;justify-content:center;gap:4px;}
+  .cal-mn{font-family:'Unbounded',sans-serif;font-weight:900;font-size:14px;color:var(--acid);letter-spacing:-0.3px;-webkit-font-smoothing:antialiased;}
+  .cal-mlbl{font-family:'DM Mono',monospace;font-size:7px;font-weight:300;letter-spacing:0.16em;text-transform:uppercase;color:var(--dim);}
+  .cal-events{background:#111;padding:16px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;}
+  .ce{font-family:'DM Mono',monospace;font-size:8px;font-weight:300;letter-spacing:0.12em;text-transform:uppercase;padding:6px 10px;border:1px solid;white-space:nowrap;}
+  .ce-pop{color:var(--acid);border-color:rgba(200,242,58,0.4);}
+  .ce-sm{color:var(--cream);border-color:var(--faint);}
+  .ce-mid{color:var(--punch);border-color:rgba(255,61,46,0.4);}
+  .ce-note{font-family:'Bricolage Grotesque',sans-serif;font-style:italic;font-weight:300;font-size:11px;color:var(--dim);margin-left:6px;}
+
+  /* PILLAR / TWO COL */
   .two-col{display:grid;grid-template-columns:1fr 1fr;gap:2px;padding:0 32px;}
-
-  /* PILLAR CARD */
   .pillar{background:#111;padding:24px 22px;display:flex;flex-direction:column;gap:12px;}
   .pillar-num{font-family:'DM Mono',monospace;font-size:8px;font-weight:300;letter-spacing:0.2em;color:var(--acid);}
+  .pillar-num.pu{color:var(--punch);}
   .pillar-title{font-family:'Unbounded',sans-serif;font-weight:900;font-size:16px;color:var(--cream);text-transform:uppercase;letter-spacing:0.04em;line-height:1.2;-webkit-font-smoothing:antialiased;}
   .pillar-body{font-family:'Bricolage Grotesque',sans-serif;font-weight:300;font-size:13px;color:var(--dim);line-height:1.65;}
   .pillar-body strong{color:var(--cream);font-weight:600;}
 
-  /* FULL WIDTH CARD */
-  .full-card{margin:0 32px 2px;background:#111;padding:24px 22px;}
-  .full-card-title{font-family:'Unbounded',sans-serif;font-weight:900;font-size:16px;color:var(--cream);text-transform:uppercase;letter-spacing:0.04em;margin-bottom:12px;-webkit-font-smoothing:antialiased;}
-  .full-card-title .ac{color:var(--acid);} .full-card-title .pu{color:var(--punch);}
-  .tag-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px;}
-  .tag{font-family:'DM Mono',monospace;font-size:8px;font-weight:300;letter-spacing:0.14em;text-transform:uppercase;padding:5px 11px;border:1px solid;white-space:nowrap;}
-  .tag-ac{color:var(--acid);border-color:var(--acid);}
-  .tag-pu{color:var(--punch);border-color:var(--punch);}
-  .tag-wh{color:var(--dim);border-color:rgba(245,240,232,0.18);}
-  .tag-go{color:var(--gold);border-color:var(--gold);}
+  /* BONUS CARD */
+  .bonus-block{padding:0 32px;margin-top:2px;}
+  .bonus-card{background:#111;padding:28px;border:1px dashed var(--acid);position:relative;overflow:hidden;}
+  .bonus-ghost{position:absolute;bottom:-14px;right:10px;font-family:'Unbounded',sans-serif;font-size:90px;font-weight:900;color:rgba(200,242,58,0.04);line-height:1;pointer-events:none;}
+  .bonus-stamp{display:inline-block;font-family:'DM Mono',monospace;font-size:8px;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;color:var(--ink);background:var(--acid);padding:4px 9px;margin-bottom:14px;}
+  .bonus-title{font-family:'Unbounded',sans-serif;font-weight:900;font-size:24px;color:var(--cream);line-height:1.05;letter-spacing:-0.6px;text-transform:uppercase;-webkit-font-smoothing:antialiased;}
+  .bonus-title .ac{color:var(--acid);}
+  .bonus-body{font-family:'Bricolage Grotesque',sans-serif;font-weight:300;font-size:13px;color:var(--dim);line-height:1.68;margin-top:12px;max-width:560px;}
+  .bonus-body strong{color:var(--cream);font-weight:600;}
 
-  /* GROWTH BLOCK */
-  .growth-block{padding:0 32px;}
-  .growth-inner{background:var(--acid);padding:28px;position:relative;overflow:hidden;}
-  .growth-wm{position:absolute;bottom:-12px;right:10px;font-family:'Unbounded',sans-serif;font-size:100px;font-weight:900;color:rgba(13,13,13,0.06);line-height:1;pointer-events:none;}
-  .growth-label{font-family:'DM Mono',monospace;font-size:8px;font-weight:300;letter-spacing:0.2em;text-transform:uppercase;color:rgba(13,13,13,0.4);margin-bottom:8px;}
-  .growth-hl{font-family:'Unbounded',sans-serif;font-weight:900;font-size:32px;color:var(--ink);line-height:0.9;letter-spacing:-1px;text-transform:uppercase;-webkit-font-smoothing:antialiased;}
-  .growth-hl .pu{color:var(--punch);}
-  .growth-body{font-family:'Bricolage Grotesque',sans-serif;font-weight:400;font-size:13px;color:rgba(13,13,13,0.6);line-height:1.6;margin-top:14px;max-width:500px;}
-  .funnel-row{display:flex;gap:6px;margin-top:18px;flex-wrap:wrap;}
-  .funnel-step{background:var(--ink);padding:8px 14px;display:flex;flex-direction:column;gap:3px;flex:1;min-width:100px;}
-  .fs-n{font-family:'Unbounded',sans-serif;font-weight:900;font-size:10px;color:var(--acid);-webkit-font-smoothing:antialiased;}
-  .fs-lbl{font-family:'DM Mono',monospace;font-size:7px;font-weight:300;letter-spacing:0.12em;text-transform:uppercase;color:var(--dim);}
-
-  /* EVENT CARDS */
-  .event-grid{display:grid;grid-template-columns:1fr 1fr;gap:2px;padding:0 32px;}
-  .ev-card{background:#111;padding:22px;display:flex;flex-direction:column;gap:10px;}
-  .ev-tag{font-family:'DM Mono',monospace;font-size:8px;font-weight:300;letter-spacing:0.18em;text-transform:uppercase;color:var(--acid);}
-  .ev-title{font-family:'Unbounded',sans-serif;font-weight:900;font-size:14px;color:var(--cream);text-transform:uppercase;letter-spacing:0.04em;line-height:1.2;-webkit-font-smoothing:antialiased;}
-  .ev-body{font-family:'Bricolage Grotesque',sans-serif;font-weight:300;font-size:12px;color:var(--dim);line-height:1.6;}
-
-  /* LAUNCH IDEAS */
-  .launch-block{padding:0 32px;}
-  .idea-card{background:#111;padding:24px;margin-bottom:2px;border-left:3px solid var(--punch);position:relative;overflow:hidden;}
-  .idea-card.second{border-left-color:var(--acid);}
-  .idea-ghost{position:absolute;bottom:-16px;right:10px;font-family:'Unbounded',sans-serif;font-size:80px;font-weight:900;color:rgba(255,61,46,0.06);line-height:1;pointer-events:none;}
-  .idea-ghost.ac{color:rgba(200,242,58,0.06);}
-  .idea-label{font-family:'DM Mono',monospace;font-size:8px;font-weight:300;letter-spacing:0.2em;text-transform:uppercase;color:var(--punch);margin-bottom:10px;}
-  .idea-label.ac{color:var(--acid);}
-  .idea-title{font-family:'Unbounded',sans-serif;font-weight:900;font-size:20px;color:var(--cream);text-transform:uppercase;letter-spacing:0.02em;line-height:1.15;margin-bottom:12px;-webkit-font-smoothing:antialiased;}
-  .idea-body{font-family:'Bricolage Grotesque',sans-serif;font-weight:300;font-size:13px;color:var(--dim);line-height:1.68;}
-  .idea-body strong{color:var(--cream);font-weight:600;}
-  .segment-row{display:flex;gap:6px;margin-top:14px;flex-wrap:wrap;}
-  .seg{background:rgba(245,240,232,0.05);border:1px solid var(--faint);padding:6px 12px;}
-  .seg-n{font-family:'DM Mono',monospace;font-size:7px;font-weight:300;letter-spacing:0.14em;text-transform:uppercase;color:var(--punch);}
-  .seg-t{font-family:'Bricolage Grotesque',sans-serif;font-weight:600;font-size:11px;color:var(--cream);margin-top:2px;}
-
-  /* PRICING */
-  .pricing-block{padding:0 32px;}
-  .price-main{background:var(--acid);padding:28px;display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:20px;margin-bottom:2px;}
-  .price-left{}
-  .price-label{font-family:'DM Mono',monospace;font-size:8px;font-weight:300;letter-spacing:0.2em;text-transform:uppercase;color:rgba(13,13,13,0.4);margin-bottom:6px;}
-  .price-num{font-family:'Unbounded',sans-serif;font-weight:900;font-size:48px;color:var(--ink);line-height:0.9;letter-spacing:-2px;-webkit-font-smoothing:antialiased;}
-  .price-period{font-family:'DM Mono',monospace;font-size:9px;font-weight:300;letter-spacing:0.16em;text-transform:uppercase;color:rgba(13,13,13,0.5);margin-top:6px;}
-  .price-note{font-family:'Bricolage Grotesque',sans-serif;font-weight:400;font-size:13px;color:rgba(13,13,13,0.6);max-width:320px;line-height:1.55;}
-  .price-extras{display:flex;flex-direction:column;gap:2px;}
-  .pe{background:#111;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;gap:16px;}
-  .pe-name{font-family:'Bricolage Grotesque',sans-serif;font-weight:600;font-size:13px;color:var(--cream);}
-  .pe-detail{font-family:'DM Mono',monospace;font-size:8px;font-weight:300;letter-spacing:0.14em;text-transform:uppercase;color:var(--dim);}
-
-  /* SCOPE TABLE */
+  /* SCOPE LISTS */
   .scope-list{display:flex;flex-direction:column;gap:2px;padding:0 32px;}
   .scope-item{background:#111;padding:14px 20px;display:flex;align-items:flex-start;gap:16px;}
   .scope-dot{width:6px;height:6px;border-radius:50%;background:var(--acid);flex-shrink:0;margin-top:5px;}
   .scope-dot.pu{background:var(--punch);}
+  .scope-dot.out{background:rgba(245,240,232,0.15);}
   .scope-text{font-family:'Bricolage Grotesque',sans-serif;font-weight:400;font-size:13px;color:var(--cream);line-height:1.5;}
   .scope-text span{font-weight:300;color:var(--dim);}
+  .scope-text.out{color:var(--dim);text-decoration:line-through;text-decoration-color:rgba(245,240,232,0.2);}
+  .scope-text.out span{text-decoration:none;}
 
-  /* WHY US */
-  .why-grid{display:grid;grid-template-columns:1fr 1fr;gap:2px;padding:0 32px;}
-  .why-card{background:var(--bone);padding:20px;position:relative;overflow:hidden;}
-  .why-ghost{position:absolute;bottom:-8px;right:8px;font-family:'Unbounded',sans-serif;font-size:64px;font-weight:900;color:rgba(13,13,13,0.05);line-height:1;pointer-events:none;}
-  .why-title{font-family:'Unbounded',sans-serif;font-size:10px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:var(--punch);margin-bottom:8px;-webkit-font-smoothing:antialiased;}
-  .why-copy{font-family:'Bricolage Grotesque',sans-serif;font-size:12px;font-weight:300;color:rgba(13,13,13,0.6);line-height:1.62;}
+  /* TERMS */
+  .terms-grid{display:grid;grid-template-columns:1fr 1fr;gap:2px;padding:0 32px;}
+  .term-card{background:#111;padding:20px;display:flex;flex-direction:column;gap:8px;}
+  .term-num{font-family:'DM Mono',monospace;font-size:8px;font-weight:300;letter-spacing:0.2em;color:var(--punch);}
+  .term-title{font-family:'Unbounded',sans-serif;font-weight:900;font-size:13px;color:var(--cream);text-transform:uppercase;letter-spacing:0.02em;-webkit-font-smoothing:antialiased;}
+  .term-body{font-family:'Bricolage Grotesque',sans-serif;font-weight:300;font-size:12px;color:var(--dim);line-height:1.6;}
+  .term-body strong{color:var(--cream);font-weight:600;}
+
+  /* LAUNCH NOTE */
+  .launch-note{margin:2px 32px;background:var(--bone);padding:28px;position:relative;overflow:hidden;}
+  .launch-stamp{display:inline-block;font-family:'DM Mono',monospace;font-size:8px;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;color:var(--cream);background:var(--ink);padding:4px 9px;margin-bottom:14px;}
+  .launch-title{font-family:'Unbounded',sans-serif;font-weight:900;font-size:22px;color:var(--ink);line-height:1.05;letter-spacing:-0.5px;text-transform:uppercase;-webkit-font-smoothing:antialiased;}
+  .launch-title .pu{color:var(--punch);}
+  .launch-body{font-family:'Bricolage Grotesque',sans-serif;font-weight:400;font-size:13px;color:rgba(13,13,13,0.62);line-height:1.65;margin-top:10px;max-width:540px;}
 
   /* CTA POSTER */
-  .cta-poster{background:var(--ink);padding:52px 32px;position:relative;overflow:hidden;border-top:3px solid var(--acid);}
+  .cta-poster{background:var(--ink);padding:52px 32px;position:relative;overflow:hidden;border-top:3px solid var(--acid);margin-top:32px;}
   .cta-wm{position:absolute;bottom:-20px;right:-8px;font-family:'Unbounded',sans-serif;font-size:110px;font-weight:900;color:rgba(200,242,58,0.04);line-height:1;pointer-events:none;letter-spacing:-3px;white-space:nowrap;}
-  .cta-hl{font-family:'Unbounded',sans-serif;font-weight:900;font-size:44px;color:var(--cream);line-height:0.9;letter-spacing:-2px;text-transform:uppercase;position:relative;z-index:2;-webkit-font-smoothing:antialiased;}
-  .cta-hl .ac{color:var(--acid);display:block;}
-  .cta-body{font-family:'Bricolage Grotesque',sans-serif;font-weight:300;font-size:14px;color:var(--dim);line-height:1.68;margin-top:20px;max-width:440px;position:relative;z-index:2;}
-  .cta-btn{display:inline-flex;align-items:center;gap:10px;background:var(--acid);color:var(--ink);font-family:'Unbounded',sans-serif;font-size:10px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;padding:13px 22px;margin-top:26px;position:relative;z-index:2;cursor:pointer;-webkit-font-smoothing:antialiased;}
+  .cta-hl{font-family:'Unbounded',sans-serif;font-weight:900;font-size:42px;color:var(--cream);line-height:0.92;letter-spacing:-2px;text-transform:uppercase;position:relative;z-index:2;-webkit-font-smoothing:antialiased;}
+  .cta-hl .ac{color:var(--acid);}
+  .cta-body{font-family:'Bricolage Grotesque',sans-serif;font-weight:300;font-size:14px;color:var(--dim);line-height:1.68;margin-top:20px;max-width:480px;position:relative;z-index:2;}
 
   /* FOOTER */
   .footer{background:var(--acid);padding:16px 32px;display:flex;align-items:center;justify-content:space-between;}
@@ -173,16 +189,13 @@
   .ft-top{font-family:'Unbounded',sans-serif;font-weight:900;font-size:9px;color:var(--ink);letter-spacing:0.5px;text-transform:uppercase;line-height:1.2;-webkit-font-smoothing:antialiased;}
   .ft-bot{font-family:'Unbounded',sans-serif;font-weight:900;font-size:9px;color:var(--ink);letter-spacing:0.5px;text-transform:uppercase;line-height:1.2;opacity:0.55;-webkit-font-smoothing:antialiased;}
   .ft-url{font-family:'DM Mono',monospace;font-size:9px;font-weight:300;color:rgba(13,13,13,0.5);letter-spacing:0.18em;text-transform:uppercase;}
-
-  /* DIVIDER */
-  .div-line{height:1px;background:var(--faint);margin:0 32px;}
 </style>
 </head>
 <body>
 
 <!-- TOP BAR -->
 <div class="topbar">
-  <span class="tb-lbl">B² Budget & Brains — Proposal for The Fifth Sense — 2026</span>
+  <span class="tb-lbl">B² Budget & Brains — Revised Proposal for The Fifth Sense — v2</span>
   <div class="tb-pip"></div>
 </div>
 
@@ -190,239 +203,301 @@
 <div class="cover">
   <div class="cover-grid"><div class="hg"></div><div class="hg"></div><div class="hg"></div><div class="hg"></div><div class="hg"></div><div class="hg"></div><div class="hg"></div><div class="hg"></div></div>
   <span class="cover-wm">B²</span>
+  <span class="cover-stamp">Revision 02</span>
   <div class="collab">
     <span class="brand-tag">Budget & Brains</span>
     <span class="cross">×</span>
     <span class="brand-tag acid">The Fifth Sense</span>
   </div>
-  <p class="cover-label">Community & Events Proposal</p>
-  <h1 class="cover-hl">Scent cannot be<br>experienced <span class="ac">on a screen.</span></h1>
-  <p class="cover-sub" style="margin-top:14px;font-size:13px;color:var(--dim);">Everything we are proposing starts from that truth.</p>
-  <p class="cover-sub">Perfume is personal. The brands that win are the ones that stop selling and start belonging. Here is how we build that for The Fifth Sense.</p>
+  <p class="cover-label">Six-Month Engagement — Events, Pop-Ups & Strategy</p>
+  <h1 class="cover-hl">Twelve rooms.<br>Three cities.<br><span class="ac">One brand.</span></h1>
+  <p class="cover-sub" style="margin-top:14px;font-size:13px;color:var(--dim);">Revised against your updated scope and budget.</p>
+  <p class="cover-sub">You told us the cadence. You told us the cities. You told us the ceiling. This is how we'd run the next six months inside it — without cutting corners on the work that actually matters.</p>
   <div class="cover-meta">
     <div class="meta-item"><span class="meta-label">Prepared by</span><span class="meta-val">Budget & Brains</span></div>
     <div class="meta-item"><span class="meta-label">Prepared for</span><span class="meta-val">The Fifth Sense</span></div>
-    <div class="meta-item"><span class="meta-label">Year</span><span class="meta-val">2026</span></div>
+    <div class="meta-item"><span class="meta-label">Engagement</span><span class="meta-val">6 Months</span></div>
+    <div class="meta-item"><span class="meta-label">Ceiling</span><span class="meta-val">₹12–15L</span></div>
   </div>
 </div>
 
 <!-- TICKER -->
 <div class="ticker">
   <div class="ticker-inner">
-    <span class="ti">Community</span><span class="td"></span><span class="ti">Events</span><span class="td"></span><span class="ti">Whatsapp</span><span class="td"></span><span class="ti">1K Members</span><span class="td"></span><span class="ti">Scent Connoisseurs</span><span class="td"></span><span class="ti">Launch Event</span><span class="td"></span><span class="ti">Built with Brains</span><span class="td"></span><span class="ti">Impact Without Waste</span><span class="td"></span>
-    <span class="ti">Community</span><span class="td"></span><span class="ti">Events</span><span class="td"></span><span class="ti">Whatsapp</span><span class="td"></span><span class="ti">1K Members</span><span class="td"></span><span class="ti">Scent Connoisseurs</span><span class="td"></span><span class="ti">Launch Event</span><span class="td"></span><span class="ti">Built with Brains</span><span class="td"></span><span class="ti">Impact Without Waste</span><span class="td"></span>
+    <span class="ti">3 Small Events</span><span class="td"></span><span class="ti">3 Mid Events</span><span class="td"></span><span class="ti">6 Pop-Ups</span><span class="td"></span><span class="ti">Mumbai</span><span class="td"></span><span class="ti">Gurgaon</span><span class="td"></span><span class="ti">Bangalore</span><span class="td"></span><span class="ti">Retainer + Actuals</span><span class="td"></span><span class="ti">Built with Brains</span><span class="td"></span>
+    <span class="ti">3 Small Events</span><span class="td"></span><span class="ti">3 Mid Events</span><span class="td"></span><span class="ti">6 Pop-Ups</span><span class="td"></span><span class="ti">Mumbai</span><span class="td"></span><span class="ti">Gurgaon</span><span class="td"></span><span class="ti">Bangalore</span><span class="td"></span><span class="ti">Retainer + Actuals</span><span class="td"></span><span class="ti">Built with Brains</span><span class="td"></span>
   </div>
 </div>
 
-<!-- THE OPPORTUNITY -->
-<div class="sec-lbl">01 — The Opportunity</div>
+<!-- SCOPE RECAP -->
+<div class="sec-lbl">01 — What You've Asked For</div>
 <div class="insight-block">
   <div class="insight-inner">
-    <p class="insight-q">Fragrance has fanatics.<br><span class="ac">The Fifth Sense should be the brand they belong to.</span></p>
-    <p class="insight-body">The fragrance category does not just have customers, it has devotees. People who chase vintage bottles, argue about top notes, and wear scent like an identity. The Fifth Sense is launching into a world where the product already has an audience. The gap? No brand in India has given that audience a real home yet. We want to build that for you before anyone else does.</p>
+    <p class="insight-q">Heard you.<br><span class="ac">Here is what we are solving for.</span></p>
+    <p class="insight-body">Twelve events across six months, spread across Gurgaon, Mumbai and Bangalore. A mix of intimate gatherings, mid-size rooms, and pop-ups that put the brand in front of people. Content is handled on your side. The launch event sits outside this engagement — we've added a short note on that at the end. This proposal is built to fit inside your ceiling with room to breathe, not flex past it.</p>
   </div>
 </div>
 
-<div class="stat-row" style="margin-top:18px;">
-  <div class="stat-card">
-    <span class="stat-n">1K</span>
-    <span class="stat-lbl">Community members<br>target by Dec 2026</span>
+<div class="recap-row">
+  <div class="recap-card">
+    <span class="recap-n">3</span>
+    <span class="recap-lbl">Small events<br>~20 guests each</span>
+    <span class="recap-sub">Intimate, curated rooms</span>
   </div>
-  <div class="stat-card">
-    <span class="stat-n">8×</span>
-    <span class="stat-lbl">Monthly touchpoints<br>inside the community</span>
+  <div class="recap-card">
+    <span class="recap-n">3</span>
+    <span class="recap-lbl">Mid events<br>~40 guests each</span>
+    <span class="recap-sub">Larger cultural moments</span>
   </div>
-  <div class="stat-card">
-    <span class="stat-n">8</span>
-    <span class="stat-lbl">Events per year<br>intimate + large format</span>
+  <div class="recap-card">
+    <span class="recap-n">6</span>
+    <span class="recap-lbl">Pop-ups<br>mixed formats</span>
+    <span class="recap-sub">Retail, kiosk, takeover</span>
   </div>
 </div>
 
-<!-- PILLAR 1: COMMUNITY -->
-<div class="sec-lbl">02 — Pillar One: The Community</div>
+<div class="city-row">
+  <div class="city-card">
+    <span class="city-tag">City 01</span>
+    <span class="city-name">Gurgaon</span>
+    <span class="city-note">Premium mall and retail density. Strong for pop-ups and mid-format events with the NCR fragrance crowd.</span>
+  </div>
+  <div class="city-card">
+    <span class="city-tag">City 02</span>
+    <span class="city-name">Mumbai</span>
+    <span class="city-note">Press, creators, cultural voices. The home city for intimate formats and the Founder's Table energy.</span>
+  </div>
+  <div class="city-card">
+    <span class="city-tag">City 03</span>
+    <span class="city-name">Bangalore</span>
+    <span class="city-note">Younger, more experimental audience. Right for open mic, workshop and design-led pop-up formats.</span>
+  </div>
+</div>
+
+<!-- EVENT TIERS -->
+<div class="sec-lbl">02 — How We Are Budgeting Events</div>
 <div class="insight-block" style="padding-bottom:0;">
   <div class="insight-inner" style="border-left-color:var(--punch);">
-    <p class="insight-q" style="font-size:22px;">A WhatsApp community for people who<br>take their scent seriously.</p>
-    <p class="insight-body">Not a broadcast channel. Not a sales group. A real, moderated space for perfume connoisseurs to talk trends, share reviews, get early access, and feel like insiders. The brand listens here. The brand learns here. Over time, this group becomes your most honest focus group and your most loyal customer base.</p>
+    <p class="insight-q" style="font-size:22px;">Not every event should cost<br>the same. <span class="pu">Mix the volume.</span></p>
+    <p class="insight-body">You asked for a mix of high-budget and low-budget events. We've structured that into three clear tiers. Every one of the twelve events gets slotted into a tier before execution, so the spend is transparent before a single rupee moves. You always see what is coming and why.</p>
   </div>
 </div>
 
-<div class="two-col" style="margin-top:2px;">
+<div class="tier-grid" style="margin-top:2px;">
+  <div class="tier-card light">
+    <span class="tier-num">Tier 01</span>
+    <span class="tier-name">Light Touch</span>
+    <span class="tier-price wh">₹30–50K</span>
+    <p class="tier-body">Low-lift activations. In-store pop-ups, kiosks in high-footfall spots, brand moments at existing cultural events. Designed to show up, not to build from scratch.</p>
+    <div class="tier-examples">
+      <span class="tx">Retail Pop-Up</span>
+      <span class="tx">Mall Kiosk</span>
+      <span class="tx">Co-Branded</span>
+    </div>
+  </div>
+  <div class="tier-card mid">
+    <span class="tier-num">Tier 02</span>
+    <span class="tier-name">Standard</span>
+    <span class="tier-price">₹75K–1.2L</span>
+    <p class="tier-body">The workhorse tier. Small-format intimate events of 20 guests, hero pop-ups with built sets, café or bar takeovers. Production goes up, but so does the memory it leaves behind.</p>
+    <div class="tier-examples">
+      <span class="tx">20-Pax Intimate</span>
+      <span class="tx">Hero Pop-Up</span>
+      <span class="tx">Café Takeover</span>
+    </div>
+  </div>
+  <div class="tier-card hero">
+    <span class="tier-num">Tier 03</span>
+    <span class="tier-name">Signature</span>
+    <span class="tier-price pu">₹1.3–2L</span>
+    <p class="tier-body">The mid-format 40-pax events. Multi-element evenings, scent and dinner pairings, multi-room experiences. These are the moments people talk about for weeks after.</p>
+    <div class="tier-examples">
+      <span class="tx">40-Pax Dinner</span>
+      <span class="tx">Multi-Room</span>
+      <span class="tx">Workshop</span>
+    </div>
+  </div>
+</div>
+
+<!-- BUDGET ALLOCATION -->
+<div class="sec-lbl">03 — Where the ₹14L Goes</div>
+<div class="alloc-block">
+  <div class="alloc-inner">
+    <span class="alloc-wm">₹14L</span>
+    <p class="alloc-label">Budget Modeled at Midpoint</p>
+    <p class="alloc-hl">Clean math.<br><span class="pu">Nothing hidden.</span></p>
+    <p class="alloc-body">We've modeled this at ₹14L so you can see the shape of it. It flexes down to ₹12L by dropping two Signature events to Standard tier, or flexes up to ₹15L with one additional Signature moment. You approve each event's tier before we spend.</p>
+    <div class="alloc-rows">
+      <div class="ar">
+        <div class="ar-left"><span class="ar-name">Monthly Retainer</span><span class="ar-note">₹60K × 6 months</span></div>
+        <span class="ar-val">₹3.60L</span>
+      </div>
+      <div class="ar">
+        <div class="ar-left"><span class="ar-name">6 Pop-Ups (mixed tiers)</span><span class="ar-note">Blend of light and standard</span></div>
+        <span class="ar-val">₹3.80L</span>
+      </div>
+      <div class="ar">
+        <div class="ar-left"><span class="ar-name">3 Small Events (20 pax)</span><span class="ar-note">Standard tier, Mumbai-led</span></div>
+        <span class="ar-val">₹2.70L</span>
+      </div>
+      <div class="ar">
+        <div class="ar-left"><span class="ar-name">3 Mid Events (40 pax)</span><span class="ar-note">Signature tier, one per city</span></div>
+        <span class="ar-val">₹3.90L</span>
+      </div>
+      <div class="ar">
+        <div class="ar-left"><span class="ar-name">Travel & Logistics Pool</span><span class="ar-note">Cross-city, on actuals</span></div>
+        <span class="ar-val">₹1.00L</span>
+      </div>
+      <div class="ar ar-total">
+        <span class="ar-name">Total — Six Months</span>
+        <span class="ar-val">₹15L*</span>
+      </div>
+    </div>
+    <p class="alloc-body" style="margin-top:12px;font-size:11px;">*Example maxed model. Actual spend flexes with tier decisions and venue choices. ₹12L is achievable with a leaner tier mix.</p>
+  </div>
+</div>
+
+<!-- SAMPLE CALENDAR -->
+<div class="sec-lbl">04 — Sample Six-Month Calendar</div>
+<div class="cal-block">
+  <div class="cal-row">
+    <div class="cal-month"><span class="cal-mn">M1</span><span class="cal-mlbl">Month One</span></div>
+    <div class="cal-events">
+      <span class="ce ce-pop">Pop-Up · Gurgaon</span>
+      <span class="ce ce-sm">Small Event · Mumbai</span>
+      <span class="ce-note">Soft opening of the cadence. Build the machine.</span>
+    </div>
+  </div>
+  <div class="cal-row">
+    <div class="cal-month"><span class="cal-mn">M2</span><span class="cal-mlbl">Month Two</span></div>
+    <div class="cal-events">
+      <span class="ce ce-pop">Pop-Up · Bangalore</span>
+      <span class="ce ce-mid">Mid Event · Mumbai</span>
+      <span class="ce-note">First signature moment. Sets the tone.</span>
+    </div>
+  </div>
+  <div class="cal-row">
+    <div class="cal-month"><span class="cal-mn">M3</span><span class="cal-mlbl">Month Three</span></div>
+    <div class="cal-events">
+      <span class="ce ce-pop">Pop-Up · Mumbai</span>
+      <span class="ce ce-sm">Small Event · Gurgaon</span>
+      <span class="ce-note">Quarterly review. Recalibrate tiers if needed.</span>
+    </div>
+  </div>
+  <div class="cal-row">
+    <div class="cal-month"><span class="cal-mn">M4</span><span class="cal-mlbl">Month Four</span></div>
+    <div class="cal-events">
+      <span class="ce ce-pop">Pop-Up · Gurgaon</span>
+      <span class="ce ce-mid">Mid Event · Gurgaon</span>
+      <span class="ce-note">NCR crescendo. Press and trade in one room.</span>
+    </div>
+  </div>
+  <div class="cal-row">
+    <div class="cal-month"><span class="cal-mn">M5</span><span class="cal-mlbl">Month Five</span></div>
+    <div class="cal-events">
+      <span class="ce ce-pop">Pop-Up · Bangalore</span>
+      <span class="ce ce-sm">Small Event · Bangalore</span>
+      <span class="ce-note">Bangalore activation month. Younger crowd.</span>
+    </div>
+  </div>
+  <div class="cal-row">
+    <div class="cal-month"><span class="cal-mn">M6</span><span class="cal-mlbl">Month Six</span></div>
+    <div class="cal-events">
+      <span class="ce ce-pop">Pop-Up · Mumbai</span>
+      <span class="ce ce-mid">Mid Event · Bangalore</span>
+      <span class="ce-note">Close the six months loud. Platform for launch.</span>
+    </div>
+  </div>
+</div>
+
+<!-- WHAT WE DO / WHAT WE DO NOT -->
+<div class="sec-lbl">05 — Scope of Work</div>
+<div class="two-col">
   <div class="pillar">
-    <span class="pillar-num">What happens inside</span>
-    <span class="pillar-title">Live conversations<br>& brand moments</span>
-    <p class="pillar-body">Trend discussions, scent of the week, member spotlights, early product drops, polls on what the community wants next. <strong>8 planned communications per month</strong>, plus 24/7 moderation to keep the vibe right.</p>
+    <span class="pillar-num">What We Own</span>
+    <span class="pillar-title">End-to-end on<br>every event</span>
+    <p class="pillar-body">Ideation, concept, venue sourcing, F&B coordination, guest list strategy, on-ground branding, production, vendor management, day-of execution. <strong>You approve, we run.</strong></p>
   </div>
   <div class="pillar">
-    <span class="pillar-num">Why it works for the brand</span>
-    <span class="pillar-title">A focus group<br>you actually own</span>
-    <p class="pillar-body">Before you launch anything, you can test it here. New scent names, packaging feedback, pricing reactions. <strong>Real opinions from real buyers</strong>, not a research report from six months ago.</p>
+    <span class="pillar-num pu">What We Do Not</span>
+    <span class="pillar-title">Content<br>production</span>
+    <p class="pillar-body">Per your note, content is <strong>excluded</strong> from this engagement. We'll coordinate with your content team on the day, brief them on shot lists, and give them the access they need. Production itself sits with you.</p>
   </div>
 </div>
 
-<!-- HOW WE GROW IT -->
-<div class="sec-lbl">03 — Growing to 1K</div>
-<div class="growth-block">
-  <div class="growth-inner">
-    <span class="growth-wm">1K</span>
-    <p class="growth-label">Growth Strategy</p>
-    <p class="growth-hl">Every member<br>is <span class="pu">earned,</span><br>not bought.</p>
-    <p class="growth-body">We do not run ads to fill a WhatsApp group. We tap into existing fragrance communities, convert buyers into members, and use your social presence to pull in the right people. Quality over numbers, always.</p>
-    <div class="funnel-row">
-      <div class="funnel-step">
-        <span class="fs-n">01</span>
-        <span class="fs-lbl">Existing<br>Communities</span>
-      </div>
-      <div class="funnel-step">
-        <span class="fs-n">02</span>
-        <span class="fs-lbl">Post-Purchase<br>Emails</span>
-      </div>
-      <div class="funnel-step">
-        <span class="fs-n">03</span>
-        <span class="fs-lbl">Instagram<br>Funnels</span>
-      </div>
-      <div class="funnel-step">
-        <span class="fs-n">04</span>
-        <span class="fs-lbl">LinkedIn<br>Outreach</span>
-      </div>
-      <div class="funnel-step">
-        <span class="fs-n">05</span>
-        <span class="fs-lbl">Event<br>Conversions</span>
-      </div>
-    </div>
+<div class="scope-list" style="margin-top:2px;">
+  <div class="scope-item"><div class="scope-dot"></div><p class="scope-text">Event ideation and concept development <span>— 2-3 options per event slot</span></p></div>
+  <div class="scope-item"><div class="scope-dot"></div><p class="scope-text">Venue sourcing across all three cities <span>— vetted against tone, budget, accessibility</span></p></div>
+  <div class="scope-item"><div class="scope-dot"></div><p class="scope-text">F&B, vendor and partner coordination <span>— briefed, contracted, managed end to end</span></p></div>
+  <div class="scope-item"><div class="scope-dot"></div><p class="scope-text">Guest list strategy and RSVP management <span>— who gets in, how they're invited</span></p></div>
+  <div class="scope-item"><div class="scope-dot"></div><p class="scope-text">On-ground branding and production <span>— decor, signage, collateral, packaging moments</span></p></div>
+  <div class="scope-item"><div class="scope-dot"></div><p class="scope-text">Day-of execution across all cities <span>— our team on the ground for every event</span></p></div>
+  <div class="scope-item"><div class="scope-dot pu"></div><p class="scope-text">4 consulting hours per month <span>— LinkedIn, Instagram, brand strategy, anything else</span></p></div>
+  <div class="scope-item"><div class="scope-dot out"></div><p class="scope-text out">Content production, photography, reels <span>— handled by your team, we coordinate access</span></p></div>
+</div>
+
+<!-- BONUS: COMMUNITY -->
+<div class="sec-lbl">06 — Included At No Extra Cost</div>
+<div class="bonus-block">
+  <div class="bonus-card">
+    <span class="bonus-ghost">+</span>
+    <span class="bonus-stamp">Bundled Free</span>
+    <p class="bonus-title">The WhatsApp community.<br><span class="ac">It is how we fill the rooms.</span></p>
+    <p class="bonus-body">Twelve events across three cities is a lot of guest lists to build from scratch. Instead, we are <strong>including the WhatsApp community work from our original proposal at no extra retainer cost</strong> — because without it, every event starts at zero. With it, you build a compounding audience that shows up, reviews, and becomes your best marketing between events.</p>
+    <p class="bonus-body" style="margin-top:8px;">8 communications a month, 24/7 moderation, growth toward 1K members across the six months. <strong>Not an add-on. Infrastructure.</strong></p>
   </div>
 </div>
 
-<!-- PILLAR 2: EVENTS -->
-<div class="sec-lbl">04 — Pillar Two: Events</div>
-<div class="insight-block" style="padding-bottom:0;">
-  <div class="insight-inner">
-    <p class="insight-q" style="font-size:20px;">Two events per quarter.<br>One intimate, one <span class="ac">unforgettable.</span></p>
-    <p class="insight-body">We believe events are not just marketing, they are memory. The goal is to create experiences that people talk about at dinner tables, post without being asked to, and remember every time they smell something new. We ideate, produce, and execute every single one.</p>
+<!-- COMMERCIAL TERMS -->
+<div class="sec-lbl">07 — Commercial Terms</div>
+<div class="terms-grid">
+  <div class="term-card">
+    <span class="term-num">Term 01</span>
+    <span class="term-title">Monthly Retainer</span>
+    <p class="term-body"><strong>₹60,000 + GST per month.</strong> Covers community management, event ideation, strategy, consulting hours and day-of management. Invoiced on the 1st of each month.</p>
+  </div>
+  <div class="term-card">
+    <span class="term-num">Term 02</span>
+    <span class="term-title">Event Execution</span>
+    <p class="term-body"><strong>Billed on actuals.</strong> Every event budget is shared and approved in writing before spend. Tiered framework keeps this predictable — no surprise invoices, no mystery line items.</p>
+  </div>
+  <div class="term-card">
+    <span class="term-num">Term 03</span>
+    <span class="term-title">Advance & Schedule</span>
+    <p class="term-body"><strong>50% of Q1 retainer</strong> (₹90K) payable on signing. Event actuals reimbursed within 7 days of itemized invoice. Keeps cashflow clean for both sides.</p>
+  </div>
+  <div class="term-card">
+    <span class="term-num">Term 04</span>
+    <span class="term-title">Quarterly Reset</span>
+    <p class="term-body"><strong>Review at month 3.</strong> We look at what's been spent, what's working, and whether the mix needs tuning for the back half. Either side can renegotiate tiers at this point.</p>
+  </div>
+  <div class="term-card">
+    <span class="term-num">Term 05</span>
+    <span class="term-title">Event Cadence</span>
+    <p class="term-body"><strong>Max 2 events per month, 5 per quarter.</strong> Carry-forward allowed within the six months. Keeps execution quality high and our team sane.</p>
+  </div>
+  <div class="term-card">
+    <span class="term-num">Term 06</span>
+    <span class="term-title">Out of Scope</span>
+    <p class="term-body"><strong>Launch event not included.</strong> Priced separately if we are engaged for it. Content production, paid media and influencer fees also sit outside this retainer.</p>
   </div>
 </div>
 
-<div class="event-grid" style="margin-top:2px;">
-  <div class="ev-card">
-    <span class="ev-tag">Intimate Format</span>
-    <span class="ev-title">How to<br>Build a Scent</span>
-    <p class="ev-body">A hands-on workshop where 15-20 people sit with a perfumer and understand the architecture of fragrance. Notes, accords, the emotion behind each choice. Guests leave with a bottle they helped create.</p>
-  </div>
-  <div class="ev-card">
-    <span class="ev-tag">Intimate Format</span>
-    <span class="ev-title">Nostalgia<br>in a Bottle</span>
-    <p class="ev-body">An evening built around scent and memory. Guests bring a scent that reminds them of someone or somewhere. Conversations happen. The brand sits at the centre of something real.</p>
-  </div>
-  <div class="ev-card">
-    <span class="ev-tag">Larger Format</span>
-    <span class="ev-title">Immersive<br>Scent Experience</span>
-    <p class="ev-body">A multi-room, sensory walkthrough where each room is a different olfactory world. Art installations, music, texture. The product is everywhere and nowhere obvious. It is a night out that happens to be marketing.</p>
-  </div>
-  <div class="ev-card">
-    <span class="ev-tag">Larger Format</span>
-    <span class="ev-title">Open Mic:<br>Scent & Story</span>
-    <p class="ev-body">Writers, poets, and perfumers take the stage to talk about smell, identity, and obsession. A cultural event that puts The Fifth Sense in a conversation much bigger than the beauty aisle.</p>
-  </div>
-</div>
-
-<!-- LAUNCH EVENT -->
-<div class="sec-lbl">05 — The Launch Event</div>
-<div class="launch-block">
-
-  <div class="idea-card">
-    <span class="idea-ghost">01</span>
-    <p class="idea-label">Idea One</p>
-    <p class="idea-title">The Launch Retreat<br>— Goa</p>
-    <p class="idea-body">A two-day villa retreat in Goa with <strong>1 anchor influencer (paid)</strong> and <strong>9 micro-influencers on barter</strong>. Four products, four launches, four completely different worlds built inside the same two days. Each segment is a self-contained story that lives on their content, independently.</p>
-    <div class="segment-row">
-      <div class="seg"><span class="seg-n">Segment 01</span><div class="seg-t">The Treasure Hunt</div></div>
-      <div class="seg"><span class="seg-n">Segment 02</span><div class="seg-t">The First Dance</div></div>
-      <div class="seg"><span class="seg-n">Segment 03</span><div class="seg-t">The Pool Party</div></div>
-      <div class="seg"><span class="seg-n">Segment 04</span><div class="seg-t">The Sports Day</div></div>
-    </div>
-    <p class="idea-body" style="margin-top:14px;">The <strong>Treasure Hunt</strong> uses clues that describe a scent, leading guests to the hidden product. The <strong>First Dance</strong> mimics a western high school prom, slow, dramatic, cinematic, built around the romance in a fragrance. The <strong>Pool Party</strong> is the fun one. The <strong>Sports Day</strong> is the unexpected one. Each segment produces a distinct content universe for each product.</p>
-  </div>
-
-  <div class="idea-card second" style="margin-top:2px;">
-    <span class="idea-ghost ac">02</span>
-    <p class="idea-label ac">Idea Two</p>
-    <p class="idea-title">The Founder's Table<br>— Mumbai</p>
-    <p class="idea-body">A more intimate, city-based launch built around the story of why The Fifth Sense exists. <strong>30 to 40 carefully curated guests</strong>, a mix of press, fragrance obsessives, cultural voices, and a handful of creators. The evening is structured as a dinner where every course is paired with a scent. Each scent is a product launch. By the end of the meal, four products have been experienced, not just smelled.</p>
-    <p class="idea-body" style="margin-top:10px;">No formal stage. No big speeches. The founder moves through the room telling the story behind each scent to small groups. Content is shot candidly. The feel is a <strong>private world that the internet gets a window into</strong>, not a press event dressed up as one. This format costs a fraction of the Goa retreat and tends to generate more genuine, emotional content.</p>
-    <div class="tag-row" style="margin-top:14px;">
-      <span class="tag tag-ac">Curated Guest List</span>
-      <span class="tag tag-wh">4 Scent x Course Pairings</span>
-      <span class="tag tag-pu">Candid Content Ops</span>
-      <span class="tag tag-go">Press + Creator Mix</span>
-    </div>
-  </div>
-
-</div>
-
-<!-- SCOPE OF WORK -->
-<div class="sec-lbl">06 — Scope of Work</div>
-<div class="scope-list">
-  <div class="scope-item"><div class="scope-dot"></div><p class="scope-text">Event ideation and concept development <span>— multiple options presented for each event slot</span></p></div>
-  <div class="scope-item"><div class="scope-dot"></div><p class="scope-text">Venue sourcing and shortlisting <span>— matched to the event's tone and your budget</span></p></div>
-  <div class="scope-item"><div class="scope-dot"></div><p class="scope-text">F&B partner coordination <span>— briefed and managed end to end</span></p></div>
-  <div class="scope-item"><div class="scope-dot"></div><p class="scope-text">Guest list strategy and management <span>— who gets invited, how they are invited, how they RSVP</span></p></div>
-  <div class="scope-item"><div class="scope-dot"></div><p class="scope-text">Branding and on-ground production <span>— decor, collateral, signage, packaging moments</span></p></div>
-  <div class="scope-item"><div class="scope-dot pu"></div><p class="scope-text">Content operations on the day <span>— photography, reels, stories, ensuring content goes out right</span></p></div>
-  <div class="scope-item"><div class="scope-dot pu"></div><p class="scope-text">WhatsApp community management <span>— 8 communications per month, 24/7 moderation</span></p></div>
-  <div class="scope-item"><div class="scope-dot pu"></div><p class="scope-text">4 consulting hours per month <span>— on LinkedIn, Instagram, or any other channel the brand needs to think through. Not limited to community and events.</span></p></div>
-</div>
-
-<!-- COMMERCIAL -->
-<div class="sec-lbl">07 — Commercial</div>
-<div class="pricing-block">
-  <div class="price-main">
-    <div class="price-left">
-      <p class="price-label">Monthly Retainer</p>
-      <p class="price-num">50K</p>
-      <p class="price-period">Per month / INR / + GST</p>
-    </div>
-    <p class="price-note">Covers community management, all moderation, event ideation and planning, and monthly consulting hours. Event execution costs are billed on actuals, with full transparency on every rupee spent.</p>
-  </div>
-  <div class="price-extras">
-    <div class="pe">
-      <span class="pe-name">Events per quarter</span>
-      <span class="pe-detail">2 events standard — carry forward allowed</span>
-    </div>
-    <div class="pe">
-      <span class="pe-name">Max events per month</span>
-      <span class="pe-detail">Cap of 2 per month</span>
-    </div>
-    <div class="pe">
-      <span class="pe-name">Max events per quarter</span>
-      <span class="pe-detail">Cap of 5 per quarter</span>
-    </div>
-    <div class="pe">
-      <span class="pe-name">Event production costs</span>
-      <span class="pe-detail">On actuals — venue, F&B, branding, content</span>
-    </div>
-    <div class="pe">
-      <span class="pe-name">Consulting hours</span>
-      <span class="pe-detail">4 hours per month, not limited to events</span>
-    </div>
-  </div>
-</div>
-
-<!-- WHY B2 -->
-<div style="background:var(--cream);padding-bottom:32px;margin-top:2px;">
-  <div class="sec-lbl-light">08 — Why Budget & Brains</div>
-  <div class="why-grid">
-    <div class="why-card"><span class="why-ghost">01</span><p class="why-title">We work lean</p><p class="why-copy">No bloated agency overhead. Every rupee in your budget goes toward the work, not our office rent.</p></div>
-    <div class="why-card"><span class="why-ghost">02</span><p class="why-title">We think brand first</p><p class="why-copy">We do not fill calendars with events. We build things that actually mean something to the people you want in your corner.</p></div>
-    <div class="why-card"><span class="why-ghost">03</span><p class="why-title">We are founders too</p><p class="why-copy">We understand what it feels like to build something from zero. We will care about this as much as you do.</p></div>
-    <div class="why-card"><span class="why-ghost">04</span><p class="why-title">We move fast</p><p class="why-copy">No 3-week feedback loops. You have a launch next month. We are ready to start tomorrow.</p></div>
+<!-- LAUNCH NOTE -->
+<div class="sec-lbl-light" style="color:rgba(13,13,13,0.35);">08 — On The Launch Event</div>
+<div style="background:var(--cream);padding-bottom:2px;">
+  <div class="launch-note">
+    <span class="launch-stamp">July / August — Separate Conversation</span>
+    <p class="launch-title">We'd like to be<br>in the running<br>for <span class="pu">the launch.</span></p>
+    <p class="launch-body">Understood that the launch is still being figured out and not part of this engagement. Worth flagging: the six months of work proposed here — the community, the events, the audiences built in each city — is <strong>exactly the groundwork that makes a launch land</strong>. When you're ready to decide, we'd like to pitch for it. Until then, this work stands on its own.</p>
   </div>
 </div>
 
 <!-- CTA -->
 <div class="cta-poster">
-  <span class="cta-wm">FIFTH SENSE</span>
-  <p class="cta-hl">You have built something<br><span class="ac">worth talking about.</span><br>Let's make sure the right people are in the room.</p>
-  <p class="cta-body">The Fifth Sense deserves a community as distinctive as its scents. We are excited about this one.</p>
+  <span class="cta-wm">LET'S GO</span>
+  <p class="cta-hl">Twelve events.<br>Six months.<br><span class="ac">Ready when you are.</span></p>
+  <p class="cta-body">We've built this to fit your budget honestly, not stretch it. If it works, we can sign this week and start scouting venues for Month One immediately.</p>
 </div>
 
 <!-- FOOTER -->
